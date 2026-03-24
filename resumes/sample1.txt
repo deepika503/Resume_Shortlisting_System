@@ -1,0 +1,14 @@
+Name: Ramesh Kumar
+Email: ramesh.kumar@email.com
+
+Summary:
+Motivated software developer with experience in Python and data analysis.
+
+Skills:
+Python, SQL, Data Analysis, Machine Learning, Communication
+
+Experience:
+2 years experience in software development and data handling.
+
+Certifications:
+Python for Data Science

@@ -1,0 +1,14 @@
+Name: Arjun Reddy
+Email: arjun.reddy@email.com
+
+Summary:
+Experienced backend developer with strong database and system design knowledge.
+
+Skills:
+Java, SQL, System Design, Communication
+
+Experience:
+4 years experience in backend development.
+
+Certifications:
+Database Management Systems

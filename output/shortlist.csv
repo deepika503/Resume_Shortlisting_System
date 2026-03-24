@@ -1,0 +1,6 @@
+Candidate Name,Matched Skills,Score (%),Rank
+sample1.txt,"python, machine learning, data analysis, sql, communication",100.0,1
+sample4.txt,"python, data analysis, sql, communication",80.0,2
+sample2.txt,"python, machine learning, communication",60.0,3
+sample5.txt,"python, machine learning, sql",60.0,4
+sample3.txt,"sql, communication",40.0,5

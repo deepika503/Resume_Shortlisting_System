@@ -1,0 +1,14 @@
+Name: Sneha Patel
+Email: sneha.patel@email.com
+
+Summary:
+Data analyst with strong skills in visualization and statistics.
+
+Skills:
+Python, Data Analysis, Excel, SQL, Communication
+
+Experience:
+3 years experience in data analysis.
+
+Certifications:
+Data Analytics Professional

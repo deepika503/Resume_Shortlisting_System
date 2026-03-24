@@ -1,0 +1,14 @@
+Name: Rahul Verma
+Email: rahul.verma@email.com
+
+Summary:
+Software engineer with interest in AI and automation.
+
+Skills:
+Python, Automation, Machine Learning, SQL
+
+Experience:
+1 year internship experience.
+
+Certifications:
+AI Fundamentals

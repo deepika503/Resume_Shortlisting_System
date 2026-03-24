@@ -1,0 +1,14 @@
+Name: Priya Sharma
+Email: priya.sharma@email.com
+
+Summary:
+Enthusiastic fresher with strong interest in machine learning and analytics.
+
+Skills:
+Python, Machine Learning, Deep Learning, Communication
+
+Experience:
+Fresher
+
+Certifications:
+Machine Learning Basics
